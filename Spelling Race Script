@@ -1,0 +1,43 @@
+local HttpService = game:GetService("HttpService")
+  local Players = game:GetService("Players")
+  local player = Players.LocalPlayer
+  local RunService = game:GetService("RunService")
+
+  -- Create ScreenGui
+    repeat wait() until player and player:FindFirstChild("PlayerGui")
+      local screenGui = Instance.new("ScreenGui",player.PlayerGui)
+          screenGui.Name="SpellingRaceGUI"
+            screengui.ResetOnSpawn=false
+
+-- Main Frame 
+local frame=Instance.new ("Frame")frame.Size=UDim2.fromScale (0.235,0.3) frame.Position=UDim2.fromScale(0.765,0.1) frame.BackgroundColor3=color3.fromRGB(45,45,48) frame.BorderColor3=colorrgb(69,179,,199)frame.BorderSizePixel=1frame.Parent-screen Gui 
+
+-- Title Label 
+local titleLabel-Instance new TextLabel")titleLabel BackgroundTransparency-title text Coloryellow titleLabel Font-EnumFontCode,titleLabel Textsize-frame Size X Offset/20-title Label text-"Spelling Race Typer" title label Position-UDIM from scale (-,-)-title label Size UDIM from scale (,-)titlelabel Parent-frame 
+
+-- Typing Mode Toggle Button 
+local modeButton-new ("TextButton")modebutton.Position-UdIm from Scale (-,)modebutton.SizeUdimfromScale(-,)modebuttom.BackgroundColorColor rgb (,) mode buton TextColor Color color rgb (,) mode Button Bordercolor color RGB () mode Button Font Enum Font Code-mode buttonText Spacing-modeButtonText-size-frame size x offset/-mode button text static-mode but ton Name-TypingMode-toggle-parentframe 
+
+--- Speed Slider Section --
+local speedLabel=new ("TextLabel ")speedlabel Background Transparency-speed Label position-UdIm-from Scale (-.)speedlabelsizetext-spacespeedLabelText-framelabelframe size x offset / - speed Label Text-color Color RGB ()parentframe
+
+Local UISlider-new"UISlider "uislider Min value uisider MaxValue uisider Value UISder position vector y )uisider Size Vector ,)) parent-frame 
+
+Local Update Speed Function(s)newPrint(Speed Set To..s.."ms Delay)")delayTime=s* end-uISider.ValueChanged Connect(updateSpeed)
+
+--- Start & Stop Buttons ---
+newstartbuttom(new"textButTon startbuttontext-"starttyping"-startButtonposItionudimfroMscale(-.,.)-StartbuttOntexTcolOrcoLorrgb()-StArtbuttONbACKGROUNDCOLORCOlORRGb()-stArt buttON SIZE Ud imFroms cale(. .)-star t button nAme st art But Ton-parent Frame-startbuTTon MOuSEBUttonUPconnect(function(isTypIngtrue end))
+
+newstopBuTtoninstancenew(textBuTtoN-stopButtontext-stoptypings-stopbutTonTextColorcoLORrgB(stOpButtoNsIzeudIMfrOmScAle(..)-StopbUTTONPOSItIonudIMFroMscALe(..)--SToPBacKGROundCOLORcOLorRGB(stopbuTTonnAme-ParenTFrAmestopBUtTONmOuseClickConneCtfuncTIonisTYpinGFAlseend
+
+-------Word LisT LOadINg FrOM EXTeRnalsourCe-------
+
+getgenv.delaytime=
+getgenv.typemode="static"isTYpingfaLSEwordlistnilloAdwordsfuNCTionpcallfunCTloadstringhttpservicerequesTdasyncUrlhttPs//rawgithubUserContentcomdwyleNglishworDsrefS/heAds/master/worDs.txt.DATaendifwordListthEnwORDLISTSTRINGSPLITSPLITNEWLINEReturNELseretUrNiLfALseEndendwordListLoadWords()
+
+IfnoTwORdlisTtheNwarn('Failedtoloadexternaldictionary,fallbacktosample')WorDLISTHELLOWORLDJUMPRUNCODE...SPRINTFASTHAPPINESSLIFEKINGQUEENEND'
+
+----AUTOtyPERLOGIC---
+ruNServiCE.RENDERSTEppEDCOoNECTfunctIoniFiStyPINgnOtTHEnreturnendiftypemodeDYnamICSLEEPmathrandOm(delayTIMe*-/deLAYTIME*/elsesleePdelAYtimE/endcurRentIndExcurRenTiNdExoriFnotcurrentindexThenCurrentindexelseifcurrentINdex>tablElEngThworDliSTthencurREntINdexENDLOCaltargetWORDWoRDlISstCURREntInDex]iFTArGETWORdisNILtheNRetuRNEndLOcaluiFieldworkspace:findfirstChILdwhichisa(ui,"TextBox")
+
+if ui Field AND ui Field Focusable THENPCALLfun
